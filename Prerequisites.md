@@ -1,5 +1,3 @@
-# Prerequisites
-
 ## Installing the required software
 
 ### [Homebrew](http://brew.sh) (optional)
