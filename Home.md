@@ -14,3 +14,6 @@
 - Build steps
 - Deploy steps
 - Dist steps
+
+## todo
+- Windows instructions where different
