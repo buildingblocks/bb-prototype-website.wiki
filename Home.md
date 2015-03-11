@@ -1,7 +1,9 @@
 # Welcome to the bb-prototype-website wiki!
 
+## Table of Content
+- [Prerequisites](Prerequisites)
 
-## todo:
+### todo:
 - Instructions for installation
 - Instructions for build
 - Technologies used:
@@ -15,5 +17,5 @@
 - Deploy steps
 - Dist steps
 
-## todo
+### moar todo
 - Windows instructions where different
