@@ -3,6 +3,7 @@
 ## Table of Contents
 - [Prerequisites](Prerequisites)
 - [Installation](Installation)
+- [Building the project](https://github.com/buildingblocks/bb-prototype-website/wiki/Building-the-project)
 
 ### todo:
 - Instructions for build
