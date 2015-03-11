@@ -1,4 +1,5 @@
 ## Installing the required software
+> Note: these instructions are currently for use on a Mac
 
 ### [Homebrew](http://brew.sh) (optional)
 You can install Homebrew to manage packages via the command line with:
