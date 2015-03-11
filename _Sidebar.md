@@ -5,3 +5,4 @@
 - [Building the project](https://github.com/buildingblocks/bb-prototype-website/wiki/Building-the-project)
 - [Working with the project](https://github.com/buildingblocks/bb-prototype-website/wiki/Working-with-the-project)
 - [Working on the project](https://github.com/buildingblocks/bb-prototype-website/wiki/Working-on-the-project)
+- [Appendix: Technologies used](https://github.com/buildingblocks/bb-prototype-website/wiki/Appendix:-Technologies-used)
