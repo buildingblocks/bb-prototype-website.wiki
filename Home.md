@@ -2,6 +2,7 @@
 
 ## Table of Contents
 - [Prerequisites](Prerequisites)
+- [Installation](Installation)
 
 ### todo:
 - Instructions for installation
