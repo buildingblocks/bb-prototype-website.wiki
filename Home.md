@@ -1,6 +1,6 @@
 # Welcome to the bb-prototype-website wiki!
 
-## Table of Content
+## Table of Contents
 - [Prerequisites](Prerequisites)
 
 ### todo:
