@@ -5,7 +5,6 @@
 - [Installation](Installation)
 
 ### todo:
-- Instructions for installation
 - Instructions for build
 - Technologies used:
 - What is Grunt/Bower/Assemble? section
