@@ -10,7 +10,5 @@
 - [Appendix: Technologies used](https://github.com/buildingblocks/bb-prototype-website/wiki/Appendix:-Technologies-used)
 
 ### todo:
-- Folder structure
-- Less structure 
-- JS structure
-- Windows instructions where different
+- [Working with the project](https://github.com/buildingblocks/bb-prototype-website/wiki/Working-with-the-project) page
+- Windows installation/build instructions where different
