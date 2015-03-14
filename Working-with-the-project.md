@@ -1,9 +1,14 @@
 # Table of Contents
-- [Folder structure](#folder-structure)
 - [Handlebars](#handlebars)
 - [Less](#less)
 - [Javascript](#javascript)
+- [Folder structure](#folder-structure)
 
+## Handlebars
+
+## Less 
+
+## JavaScript
 
 ## Folder structure
 Frontend code structure for BB Prototype Website. Generated 14 March 2015 using [Frontend.md](http://github.com/animade/frontend-md)
@@ -80,9 +85,3 @@ src/
 |        |- utilities.js _____________________ # 
 |        |- viewport-resize.js _______________ # 
 ````
-
-## Handlebars
-
-## Less 
-
-## JavaScript
