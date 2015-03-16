@@ -37,5 +37,5 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 brew install node
 ```
 ```
-sudo npm install bower grunt grunt-cli -g
+sudo npm i bower grunt grunt-cli -g
 ```
