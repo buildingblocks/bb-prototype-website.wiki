@@ -1,4 +1,11 @@
-## General
+## Contributing
+In lieu of a formal styleguide, take care to maintain the existing coding style.
+
+- Install [editorconfig-sublime](https://github.com/sindresorhus/editorconfig-sublime) for [Sublime Text](http://www.sublimetext.com) to help with consistent code formatting.
+- Commit messages loosely adhere to [these guidelines](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit).
+- Versioning adheres to [Semver](http://semver.org).
+
+## Pull requests
 If creating a [pull request](https://github.com/buildingblocks/bb-prototype-website/pulls), make sure the [Travis build](https://travis-ci.org/buildingblocks/bb-prototype-website) has passed before submitting it (this is shown when you initiate the request).
 
 ## Updating the build process
