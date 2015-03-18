@@ -1,5 +1,5 @@
 ## Installing the required software
-_**Note:** the majority of these instructions are currently for use on a Mac. Windows instructions are included where appropriate._
+_**Note:** the majority of these instructions are for use on a Mac. Windows instructions are included where appropriate._
 
 ### [Homebrew](http://brew.sh) (Mac - optional)
 You can install Homebrew to manage packages via the command line with:
