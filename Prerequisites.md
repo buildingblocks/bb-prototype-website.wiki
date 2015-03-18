@@ -20,7 +20,7 @@ If you don’t have Bower installed globally on your machine, install it via npm
 ```sh
 sudo npm install -g bower
 ```
-_**Note:** For Windows machines, drop the `sudo`, but you may have to run Powershell as Admininstrator to install the module globally._
+_**Note:** For Windows machines, drop the `sudo`, but you may have to run Powershell as Administrator to install the module globally._
 
 ### [Grunt](http://gruntjs.org)
 If you don’t have Grunt and the [Grunt command line tools](http://gruntjs.com/using-the-cli) installed globally on your machine, install it via npm:
