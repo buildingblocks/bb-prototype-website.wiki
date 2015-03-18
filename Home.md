@@ -11,4 +11,3 @@
 
 ### todo:
 - [Working with the project](https://github.com/buildingblocks/bb-prototype-website/wiki/Working-with-the-project) page
-- Windows [installation](Installation)/[build](https://github.com/buildingblocks/bb-prototype-website/wiki/Building-the-project) instructions where different
