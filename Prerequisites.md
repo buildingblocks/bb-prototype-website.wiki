@@ -32,7 +32,8 @@ sudo npm install -g grunt grunt-cli
 
 ---
 
-## The lazy three-liner... (sorry, Mac only)
+## The lazy three-liner... 
+(sorry, Mac only)
 ```sh
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
