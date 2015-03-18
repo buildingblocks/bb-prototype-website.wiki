@@ -16,7 +16,7 @@ brew install git
 ```
 or using [the installer](http://www.git-scm.com/download/win) (on Windows).
 
-_**Note:** When running the installer on Windows, select *Using Git from the Windows Command Prompt* on the 5th step so you can run commands from Powershell_
+_**Note:** When running the installer on Windows, select **Using Git from the Windows Command Prompt** on the 5th step so you can run commands from Powershell_
 
 ### 3. [Node](http://nodejs.org)
 Install NodeJS either via Homebrew with the following command: 
