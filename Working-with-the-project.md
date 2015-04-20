@@ -1,8 +1,11 @@
 # Table of Contents
+- [Mustache](#mustache)
 - [Handlebars](#handlebars)
 - [Less](#less)
 - [Javascript](#javascript)
 - [Folder structure](#folder-structure)
+
+## Mustache
 
 ## Handlebars
 
