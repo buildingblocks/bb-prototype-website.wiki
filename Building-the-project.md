@@ -1,21 +1,7 @@
-## Building the prototype website
-### Build and watch
-To build the distribution files and watch for changes:
-```sh
-grunt 
-```
-This is the default task.
+## Build the project
 
-### Build, watch and serve
-To build the distribution files, watch for changes and serve the prototype website locally:
-```sh
-grunt server
-```
+There are a couple different ways to build
 
-### Build for production
-To build the distribution files ready for production:
-```sh
-grunt deploy --dest
-```
-Where _dest_ is the destination you need the files copied to. This task tends to be ran on the TeamCity build server.
-
+- `gulp` this will build the project and run the watch task, so any changes to the files now will cause the build to run again automatically
+- `gulp serve` this will build and watch the project plus serve the site locally
+- `gulp production` same as running gulp but minifies files and doesn't run the watch or serve tasks
